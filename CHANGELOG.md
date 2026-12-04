@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.6.4](https://github.com/TheMeinerLP/BlueMapS3Storage/compare/v1.6.3...v1.6.4) (2026-12-04)
+
+
+### Bug Fixes
+
+* **deps:** update dependency software.amazon.awssdk:s3 to v2.59.16 ([#103](https://github.com/TheMeinerLP/BlueMapS3Storage/issues/103)) ([cd65efe](https://github.com/TheMeinerLP/BlueMapS3Storage/commit/cd65efebf4fc895588b056c60782d8904cf663bf))
+
 ## [1.6.3](https://github.com/TheMeinerLP/BlueMapS3Storage/compare/v1.6.2...v1.6.3) (2026-11-27)
 
 
